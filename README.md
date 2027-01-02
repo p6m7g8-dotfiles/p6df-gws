@@ -17,7 +17,7 @@
 
 ## Summary
 
-TODO: Add a short summary of this module.
+Builds the googleworkspace gws CLI and adds helpers that fetch Google Workspace OAuth tokens through gcloud.
 
 ## Contributing
 
