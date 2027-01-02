@@ -1,4 +1,5 @@
 # shellcheck shell=bash
+# Summary: Builds the googleworkspace gws CLI and adds helpers that fetch Google Workspace OAuth tokens through gcloud.
 ######################################################################
 #<
 #
